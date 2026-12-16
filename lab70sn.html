@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+                /*Сложение трёх чисел
+        Напишите функцию sumThree(a, b, c), которая принимает три
+        числа и возвращает их сумму
+        */
+        const sumThree = (a, b, c) => {
+            return a + b + c;
+        };
+
+        /*Проверка на отрицательное число
+        Напишите функцию isNegative(num), которая возвращает
+        true, если число отрицательное, и false в противном случае.
+        */
+        const isNegative = (num) => {
+            return num < 0;
+        };
+
+        /*Умножение чисел
+        Напишите функцию multiply(a, b), которая возвращает
+        произведение двух чисел.*/
+        const  multiply = (a, b) => {
+            return a * b;
+        };
+
+        /*Определение целого числа
+        Напишите функцию isInteger(num), которая проверяет,
+        является ли число целым. */
+        const isInteger = (num) => {
+            return Number.isInteger(num);
+        };
+        /*Подсчет процента
+        Напишите функцию percentage(total, percent), которая
+        вычисляет, сколько составляет percent процентов от числа
+        total*/
+        const percentage = (total, percent) => {
+            return total * percent / 100;
+        };
+        /*Последний символ строки
+        Напишите функцию lastChar(str), которая возвращает
+        последний символ строки*/
+        const lastChar = (str) => {
+            return str[str.length - 1];
+        };
+        /*Преобразование строки в нижний регистр
+        Напишите функцию toLower(str), которая возвращает строку в
+        нижнем регистре.*/
+        const toLower = (str) => {
+            return str.toLowerCase();
+        };
+        /*Проверка вхождения подстроки
+        Напишите функцию contains(str, subStr), которая
+        проверяет, содержит ли строка str подстроку subStr.*/
+        const contains = (str, subStr) => {
+            return str.includes(subStr);
+        };
+        /*Удвоение строки
+        Напишите функцию repeatTwice(str), которая возвращает
+        строку, повторённую дважды*/
+        const repeatTwice = (str) => {
+            return str.repeat(2);
+        };
+        /*Удаление пробелов с начала и конца строки
+        Напишите функцию trimSpaces(str), которая удаляет пробелы
+        в начале и конце строки.*/
+        const trimSpaces = (str) => {
+            return str.trim();
+        };
+        /*Логическое "И НЕ"
+        Напишите функцию andNot(a, b), которая возвращает результат
+        логической операции "И НЕ".*/
+        const andNot = (a, b) => {
+            return a && !b;
+        };
+        /*Проверка значения
+        Напишите функцию isTrue(value), которая возвращает true,
+        если передано булевое значение true, и false в противном случае.*/
+        const isTrue = (value) => {
+            return value === true;
+        };
+        /*Сравнение двух логических значений
+        Напишите функцию isSame(a, b), которая возвращает true,
+        если значения одинаковые, и false в противном случае.*/
+        const isSame = (a, b) => {
+            return a===b;
+        };
+        /*Логическое исключающее "ИЛИ"
+        Напишите функцию xor(a, b), которая возвращает результат
+        операции "исключающее ИЛИ"*/
+        const xor = (a, b) => {
+            return a!==b;
+        }
+        /*Обратное значение
+        Напишите функцию toggle(value), которая возвращает
+        обратное булевое значение*/
+        const toggle = (value) => {
+            return !value;
+        };
+        /*Проверка существования свойства
+        Напишите функцию hasKey(obj, key), которая проверяет, есть
+        ли у объекта obj свойство key.*/
+        const hasKey = (obj, key) => {
+            return key in obj;
+        };
+        /*Получение всех ключей объекта
+        Напишите функцию getKeys(obj), которая возвращает строку со
+        всеми ключами объекта через запятую*/
+        const getKeys = (obj) => {
+            return Object.keys(obj).join(",");
+        };
+        /*Сравнение двух объектов
+        Напишите функцию isEqual(obj1, obj2), которая возвращает
+        true, если объекты идентичны.*/
+        const isEqual =(obj1, obj2) => {
+            return JSON.stringify(obj1) === JSON.stringify(obj2);
+        };
+        /*Удаление свойства из объекта
+        Напишите функцию removeKey(obj, key), которая удаляет
+        свойство key из объекта obj.*/
+        const removeKey = (obj, key) => {
+            delete obj[key]; 
+            return obj;   
+        };
+        /*Проверка значения свойства
+        Напишите функцию isValueEqual(obj, key, value),
+        которая проверяет, равно ли значение свойства key в объекте obj
+        переданному значению value.*/
+        const isValueEqual = (obj, key, value) => {
+            return obj[key] === value;
+        };
+        /*Создание массива из чисел
+        Напишите функцию createArray(start, end), которая
+        принимает два числа start и end и возвращает массив чисел от
+        start до end включительно.*/
+        const createArray = (start, end) => {
+            let array = [];
+
+            for(let i = start; i <= end; i++) {
+                array.push(i);
+            }
+            return array;
+        };
+
+        /*Проверка элемента в массиве
+        Напишите функцию contains(array, element), которая
+        проверяет, есть ли элемент в массиве*/
+        const containss = (array, element) => {
+            return array.includes(element);
+        };
+
+        /*Длина массива
+        Напишите функцию getLength(array), которая возвращает
+        количество элементов в массиве.*/
+        const getLength = (array) => {
+        return array.length;
+        };
+
+        /*Добавление элемента в конец массива
+        Напишите функцию addToEnd(array, element), которая
+        добавляет элемент в конец массива и возвращает обновленный
+        массив*/
+        const addToEnd = (array, element) => {
+            array.push(element);
+            return array;
+        };
+
+        /*Получение последнего элемента массива
+        Напишите функцию getLastElement(array), которая
+        возвращает последний элемент массива.*/
+        const getLastElement = (array) => {
+            return array[array.length-1];
+        };
+
+        /*Вывод всех элементов массива в консоль
+        Напишите функцию logElements(array), которая выводит
+        каждый элемент массива в консоль*/
+        const logElements = (array) => {
+            array.forEach((element) => {
+                console.log(element);
+            });
+        };
+        /*Сумма чисел массива
+        Напишите функцию sumArray(array), которая считает и
+        возвращает сумму всех чисел в массиве*/
+        const sumArray = (array) => {
+            let sum = 0;
+            array.forEach((element) => {
+                sum += element;
+        });
+            return sum;
+        };
+        /*Преобразование строк в верхний регистр
+        Напишите функцию toUpperCase(array), которая выводит
+        строки массива в верхнем регистре (без изменения массива).*/
+        const toUpperCase = (array) => {
+        array.forEach((element) => {
+            console.log(element.toUpperCase());
+        });
+        };
+        /*Подсчёт количества отрицательных чисел
+        Напишите функцию countNegatives(array), которая
+        возвращает количество отрицательных чисел в массив*/
+        const countNegatives = (array) => {
+        let count = 0;
+        array.forEach((element) => {
+            if (element < 0) {
+                count ++;
+            }
+        });
+            return count;
+        };
+
+        /*Проверка чётных чисел
+        Напишите функцию logEven(array), которая выводит только
+        чётные числа из массива в консоль.*/
+        const logEven = (array) => {
+            array.forEach((element) => {
+                if (element % 2 === 0) {
+                    console.log(element);
+            }
+        });
+        };
+
+        /*Квадраты чисел
+        Напишите функцию squareNumbers(array), которая
+        возвращает новый массив, содержащий квадраты чисел из
+        исходного массива.*/
+        const squareNumbers = (array) => {
+            return array.map((element) => {
+                return element **2;
+            });
+        };
+
+        /*Удвоение элементов массива
+        Напишите функцию doubleElements(array), которая
+        возвращает массив, в котором каждый элемент исходного массива
+        умножен на 2.*/
+        const doubleElements = (array) => {
+            return array.map((element) => {
+                return element * 2;
+            });
+        };
+
+        /*Извлечение первых букв строк
+        Напишите функцию getFirstLetters(array), которая
+        принимает массив строк и возвращает массив первых букв каждой
+        строки.*/
+        const getFirstLetters = (array) => {
+            return array.map((element) => {
+                return element [0];
+            });
+        };
+
+        /*Добавление префикса к строкам
+        Напишите функцию addPrefix(array, prefix), которая
+        возвращает массив строк с добавленным префиксом к каждому
+        элементу*/
+        const addPrefix = (array, prefix) => {
+            return array.map((element) => {
+            return prefix + element;
+        });
+        };
+
+        /*Приведение чисел к строкам
+        Напишите функцию numbersToStrings(array), которая
+        преобразует все числа массива в строки и возвращает новый массив.*/
+        const numbersToStrings = (array) => {
+            return array.map((element) => {
+                return String(element);
+        });
+        };
+
+    </script>
+</body>
+</html>
